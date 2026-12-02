@@ -1,0 +1,95 @@
+{
+  "info": {
+    "name": "SentinelTranslate AI API",
+    "description": "100% Offline AI Multilingual Intelligence Platform for Nepali and Sinhala Document Translation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "System Health",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/api/v1/system/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "system", "health"]
+        }
+      }
+    },
+    {
+      "name": "Translate Text",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"text\": \"नेपाल सेना जङ्गी अड्डा\",\n  \"source_lang\": \"npi_Deva\",\n  \"target_lang\": \"eng_Latn\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/v1/translate",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "translate"]
+        }
+      }
+    },
+    {
+      "name": "Summarize Document",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"text\": \"The Ministry of Defense issued an official notice instructing army headquarters to remain on high alert.\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/v1/summary",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "summary"]
+        }
+      }
+    },
+    {
+      "name": "Risk Analysis",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"text\": \"TOP SECRET: Classified military operation threat level high.\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/v1/risk-analysis",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "risk-analysis"]
+        }
+      }
+    },
+    {
+      "name": "Custom Vocabulary CRUD",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/api/v1/vocabulary",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "vocabulary"]
+        }
+      }
+    }
+  ]
+}

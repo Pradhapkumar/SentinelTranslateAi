@@ -1,0 +1,40 @@
+{
+  "_meta": {"domain": "education", "description": "Education and academic terminology", "version": "1.0"},
+  "npi_Deva": {
+    "विश्वविद्यालय": "University",
+    "त्रिभुवन विश्वविद्यालय": "Tribhuvan University",
+    "काठमाडौं विश्वविद्यालय": "Kathmandu University",
+    "महाविद्यालय": "College",
+    "विद्यालय": "School",
+    "शिक्षक": "Teacher",
+    "प्राध्यापक": "Professor",
+    "विद्यार्थी": "Student",
+    "पाठ्यक्रम": "Curriculum",
+    "परीक्षा": "Examination",
+    "प्रमाणपत्र": "Certificate",
+    "डिग्री": "Degree",
+    "छात्रवृत्ति": "Scholarship",
+    "शिक्षा मन्त्रालय": "Ministry of Education",
+    "उच्च शिक्षा": "Higher Education",
+    "माध्यमिक शिक्षा": "Secondary Education",
+    "प्राथमिक शिक्षा": "Primary Education",
+    "अनुसन्धान": "Research",
+    "शोधपत्र": "Research Paper / Thesis"
+  },
+  "sin_Sinh": {
+    "විශ්වවිද්‍යාලය": "University",
+    "කොළඹ විශ්වවිද්‍යාලය": "University of Colombo",
+    "ජෙව": "Jaffna University",
+    "පාසල": "School",
+    "ගුරුවරයා": "Teacher",
+    "ශිෂ්‍යයා": "Student",
+    "විභාගය": "Examination",
+    "සාමාර්ථය": "Grade / Result",
+    "ශිෂ්‍යත්ව": "Scholarship",
+    "ඉගෙනුම": "Learning / Education",
+    "අධ්‍යාපන අමාත්‍යාංශය": "Ministry of Education",
+    "උසස් අධ්‍යාපන": "Higher Education",
+    "පර්යේෂණ": "Research",
+    "නිබන්ධනය": "Thesis / Dissertation"
+  }
+}

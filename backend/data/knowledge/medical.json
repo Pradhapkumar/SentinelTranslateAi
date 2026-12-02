@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "domain": "medical",
+    "description": "Medical, health, and clinical terms for Nepali and Sinhala"
+  },
+  "npi_Deva": {
+    "स्वास्थ्य मन्त्रालय": "Ministry of Health",
+    "अस्पताल": "Hospital",
+    "चिकित्सक": "Medical Doctor / Physician",
+    "स्वास्थ्य चौकी": "Health Post",
+    "औषधि": "Medicine / Pharmaceutical",
+    "रोग": "Disease / Infection",
+    "खोप": "Vaccination / Vaccine",
+    "रक्तचाप": "Blood Pressure",
+    "आपतकालीन": "Emergency Department"
+  },
+  "sin_Sinh": {
+    "සෞඛ්‍ය අමාත්‍යාංශය": "Ministry of Health",
+    "රෝහල": "Hospital",
+    "වෛද්‍යවරයා": "Medical Doctor",
+    "ඖෂධ": "Pharmaceuticals / Medicine",
+    "එන්නත": "Vaccine",
+    "රෝගය": "Disease",
+    "රුධිර පීඩනය": "Blood Pressure",
+    "හදිසි ප්‍රතිකාර": "Emergency Treatment"
+  }
+}

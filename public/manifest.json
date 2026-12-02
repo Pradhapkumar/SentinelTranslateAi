@@ -1,0 +1,22 @@
+{
+  "short_name": "SentinelAI",
+  "name": "SentinelTranslate AI — Multilingual Intelligence",
+  "description": "100% Offline Multilingual Document Intelligence Platform for Nepali and Sinhala Translation",
+  "icons": [
+    {
+      "src": "pwa-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#080E1C",
+  "theme_color": "#00E5FF",
+  "display": "standalone",
+  "orientation": "portrait-primary"
+}

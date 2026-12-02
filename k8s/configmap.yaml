@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sentinel-config
+  namespace: sentinel-ai
+data:
+  HOST: "0.0.0.0"
+  PORT: "8000"
+  DEBUG: "false"
+  OFFLINE_MODE: "true"
+  API_V1_PREFIX: "/api/v1"
+  LOG_ROTATION: "10 MB"
+  LOG_RETENTION: "30 days"

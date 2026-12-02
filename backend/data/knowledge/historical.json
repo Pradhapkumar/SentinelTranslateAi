@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "domain": "historical",
+    "description": "Historical, royal, and ancient South Asian vocabulary for Nepali and Sinhala"
+  },
+  "npi_Deva": {
+    "शाह वंश": "Shah Dynasty",
+    "मल्ल काल": "Malla Era",
+    "राणा शासन": "Rana Regime",
+    "हनुमान ढोका": "Hanuman Dhoka Palace",
+    "नारायणहिटी": "Narayanhiti Palace",
+    "सुगौली सन्धि": "Treaty of Sugauli",
+    "द्रव्य शाह": "Drabya Shah",
+    "पृथ्वीनारायण शाह": "Prithvi Narayan Shah",
+    "भक्तपुर दरबार": "Bhaktapur Durbar Square",
+    "पाटन दरबार": "Patan Durbar Square"
+  },
+  "sin_Sinh": {
+    "අනුරාධපුර": "Anuradhapura Kingdom",
+    "පොළොන්නරුව": "Polonnaruwa Kingdom",
+    "මහනුවර රාජධානිය": "Kandy Kingdom",
+    "සීගිරිය": "Sigiriya Rock Fortress",
+    "මහාවංශය": "Mahavamsa Chronicle",
+    "ශ්‍රී දළදා මාළිගාව": "Temple of the Tooth Relic",
+    "දුටුගැමුණු": "King Dutugemunu",
+    "පරාක්‍රමබාහු": "King Parakramabahu",
+    "උඩරට ගිවිසුම": "Kandyan Convention of 1815"
+  }
+}

@@ -1,0 +1,56 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sentinel-backend
+  namespace: sentinel-ai
+  labels:
+    app: sentinel-translate
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: sentinel-translate
+  template:
+    metadata:
+      labels:
+        app: sentinel-translate
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        fsGroup: 1000
+      containers:
+        - name: sentinel-api
+          image: sentineltranslate:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: sentinel-config
+          resources:
+            requests:
+              memory: "1Gi"
+              cpu: "500m"
+            limits:
+              memory: "4Gi"
+              cpu: "2000m"
+          livenessProbe:
+            httpGet:
+              path: /api/v1/system/health
+              port: 8000
+            initialDelaySeconds: 30
+            periodSeconds: 15
+          readinessProbe:
+            httpGet:
+              path: /api/v1/system/health
+              port: 8000
+            initialDelaySeconds: 15
+            periodSeconds: 10
+          volumeMounts:
+            - name: sentinel-storage
+              mountPath: /app/data
+      volumes:
+        - name: sentinel-storage
+          persistentVolumeClaim:
+            claimName: sentinel-data-pvc

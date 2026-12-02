@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "domain": "finance",
+    "description": "Financial, banking, and economic vocabulary for Nepali and Sinhala"
+  },
+  "npi_Deva": {
+    "नेपाल राष्ट्र बैंक": "Nepal Rastra Bank (Central Bank of Nepal)",
+    "वित्त मन्त्रालय": "Ministry of Finance",
+    "राजस्व": "Revenue / Tax",
+    "बजेट": "Fiscal Budget",
+    "ऋण": "Loan / Credit",
+    "नेपाली रुपैयाँ": "Nepalese Rupee (NPR)",
+    "वैदेशिक मुद्रा": "Foreign Exchange Currency",
+    "खाता": "Bank Account",
+    "लाभांश": "Dividend"
+  },
+  "sin_Sinh": {
+    "ශ්‍රී ලංකා මහ බැංකුව": "Central Bank of Sri Lanka",
+    "මුදල් අමාත්‍යාංශය": "Ministry of Finance",
+    "ආදායම": "Revenue",
+    "අයවැය": "Annual Budget",
+    "ණය": "Credit / Loan",
+    "ශ්‍රී ලංකා රුපියල්": "Sri Lankan Rupee (LKR)",
+    "විදේශ විනිමය": "Foreign Exchange",
+    "ගිණුම": "Bank Account"
+  }
+}

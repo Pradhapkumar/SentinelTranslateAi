@@ -1,0 +1,37 @@
+{
+  "_meta": {"domain": "tourism", "description": "Tourism, hospitality, and travel terminology", "version": "1.0"},
+  "npi_Deva": {
+    "पर्यटन": "Tourism",
+    "होटल": "Hotel",
+    "रेस्टुरेन्ट": "Restaurant",
+    "ट्रेकिङ": "Trekking",
+    "पदयात्रा": "Hiking / Trekking",
+    "पर्वतारोहण": "Mountaineering",
+    "सफारी": "Safari",
+    "राष्ट्रिय निकुञ्ज": "National Park",
+    "चितवन राष्ट्रिय निकुञ्ज": "Chitwan National Park",
+    "बर्दिया राष्ट्रिय निकुञ्ज": "Bardia National Park",
+    "अन्नपूर्ण": "Annapurna",
+    "मनास्लु": "Manaslu",
+    "लाङटाङ": "Langtang",
+    "भ्रमण": "Tour / Travel",
+    "आवास": "Accommodation",
+    "यातायात": "Transportation"
+  },
+  "sin_Sinh": {
+    "සංචාරය": "Tourism / Travel",
+    "හෝටලය": "Hotel",
+    "ආගන්තුක සංග්‍රහය": "Hospitality",
+    "ජාතික වනෝද්‍යානය": "National Park",
+    "යාල": "Yala (National Park)",
+    "විල්පත්තු": "Wilpattu (National Park)",
+    "කිලිනොච්චිය": "Kilinochchi",
+    "නුවරඑළිය": "Nuwara Eliya (hill station)",
+    "ගාල්ල කොටුව": "Galle Fort",
+    "රාවණා ඇල්ල": "Ravana Falls",
+    "හෝර්ටන් තැන්න": "Horton Plains",
+    "ඇලිෆන්ට් ඔර්ෆනේජ්": "Elephant Orphanage",
+    "හස්තශිල්ප": "Handicrafts",
+    "සංස්කෘතික": "Cultural"
+  }
+}
