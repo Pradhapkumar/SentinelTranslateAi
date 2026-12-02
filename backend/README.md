@@ -32,7 +32,7 @@ Upload → Type Detection → OCR (PaddleOCR) → Language Detection (FastText)
 ### 1. One-shot setup
 
 ```bash
-cd "d:\SentinelTranslate AI\backend"
+cd backend
 python setup.py
 ```
 
@@ -57,7 +57,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ### 3. Start the frontend
 
 ```bash
-# From the project root (d:\SentinelTranslate AI)
+# From the project root
 npm run dev
 ```
 

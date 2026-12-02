@@ -14,32 +14,34 @@ dist
 dist-ssr
 *.local
 
-# Python & virtual environments
+# Python environments & caches
 .venv/
 venv/
 env/
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
 .pytest_cache/
 .coverage
 htmlcov/
 
-# Environment variables & local secrets
+# Environment variables
 .env
 .env.*
 !.env.example
 
-# Local SQLite databases, backups & temporary uploads
-backend/data/*.db
-backend/data/*.sqlite*
-backend/data/backups/
+# Runtime data, temp uploads & local SQLite databases
 backend/temp/
+backend/data/*.db
+backend/data/*.db-*
+backend/data/backups/
 
-# Editor & OS files
+# Editor & local tooling directories
 .vscode/*
 !.vscode/extensions.json
 .idea
+.claude-dev-helper/
 .DS_Store
 Thumbs.db
 *.suo
@@ -47,4 +49,3 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
-.claude-dev-helper/
